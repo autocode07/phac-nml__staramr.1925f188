@@ -1,0 +1,14 @@
+__pycache__
+*.swp
+/databases
+/example
+/.idea
+*.pyc
+/build
+/dist
+/staramr.egg-info
+/staramr/databases/data/
+/.eggs
+/.venv
+/.mypy_cache
+/.vscode
